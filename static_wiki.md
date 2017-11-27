@@ -22,4 +22,4 @@ This is the digital elevation model that corresponds to the nldas2 variables. nl
 
 I have used two different forest canopy density datasets. I define the exact file name for the forden variable in the `main_UpperColoradoRiverYYYY.pro`
 
-see the [forest canopy density wiki](forest_wiki.md) for more details.
+see the [[forest canopy density wiki|forest_wiki]] for more details.

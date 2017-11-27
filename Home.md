@@ -49,13 +49,12 @@ Copies of all the input files for the Upper Colorado River domain for 2000-2012 
 
 # fractional snow covered area (fsca)
 
-see the [fsca preparation wiki](fsca_wiki.md)
+see the [[fsca preparation wiki|fsca_wiki]]
 
 # meteorological forcings
 
-see the [meteorological data preparation wiki](meto_wiki.md)
+see the [[meteorological data preparation wiki|meto_wiki]]
 
 # static variables
 
-see the [static input wiki](static_wiki.md)
-[[static input wiki|static_wiki]]
+see the [[static input wiki|static_wiki]]

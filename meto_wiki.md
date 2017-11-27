@@ -16,13 +16,13 @@ The variables (and filenames) you need are:
 # Details
 Bin used a climate software called grads so that's what the workflow is based around. It's not particularly intuitive but it does deal with large GRIB data well. I found it easy to install on a mac with homebrew. Bin uses linux which led to some differences though.
 
-Bin and I had an [email exchange](bin_emailexchange.md) where I tried to get this working on my computer.  I ended up with several issues that I never resolved and Bin wasn't sure how serious they were. They resulted from version differences and OS differences between our computers. In the end, I never created new input data to run the reconstruction (except forest canopy density and fsca), I only ran the reconstruction with existing meteo data from Bin and with different fsca. Since I never got this workflow to work all I can pass on is in the email thread. In the thread you will see:
+Bin and I had an [email exchange](bin_emailexchange.txt) where I tried to get this working on my computer.  I ended up with several issues that I never resolved and Bin wasn't sure how serious they were. They resulted from version differences and OS differences between our computers. In the end, I never created new input data to run the reconstruction (except forest canopy density and fsca), I only ran the reconstruction with existing meteo data from Bin and with different fsca. Since I never got this workflow to work all I can pass on is in the email thread. In the thread you will see:
 
 1. `get.sh` to download grib files for the forcings
 2. a link to install some grib utilities http://www.cpc.ncep.noaa.gov/products/wesley/grib2ctl.html which involves installing wgrib and running a perl script.
 3. some grads scripts to convert the downloaded data to the binary files needed for the reconstruction. you'll see in the filenames for each variable in his scripts.
 
-Bin hosts his library of grads scripts at http://bguan.bol.ucla.edu/bGASL.html but the files attached to his emails can be found by date in the [snodis repo](../blob/prepare_meteo).
+Bin hosts his library of grads scripts at http://bguan.bol.ucla.edu/bGASL.html but the files attached to his emails can be found by date in the [snodis repo](../blob/master/prepare_meteo).
 
 # Suggestions
 I would recommend a workflow that uses more easily accessible utilities and file formats so that future generations will have it easier. NASA's earthdata portal I linked above is much improved from when I was going through this so you could actually subset the nldas2 files in space and time and download netcdf files, which I think you will find easier to work with. Based on my recollection and quickly rereading the aboutgriddeddata page I linked above, you'll need to produce a flat binary file where the raster grid is formatted rowwise from bottom left to top right.  each XY grid is stacked in time. You can also look at [tif2dat.m](../blob/master/prepare_fsca/tif2dat.m) in `prepare_fsca` for converting a stack of geotifs to the correct .dat format. Also, below is an r function to read the files:
