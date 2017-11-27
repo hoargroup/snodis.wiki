@@ -58,3 +58,4 @@ see the [meteorological data preparation wiki](meto_wiki.md)
 # static variables
 
 see the [static input wiki](static_wiki.md)
+[[static input wiki|static_wiki]]
